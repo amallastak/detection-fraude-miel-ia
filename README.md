@@ -1,6 +1,6 @@
 # Détection de la Fraude du Miel par Intelligence Artificielle
 
-Projet de stage MAScIR - Développement d'une méthode non destructive basée sur la spectroscopie VIS-NIR et l'apprentissage automatique pour la détection de l'adultération du miel.
+Stage de recherche et développement axé sur l'application de l'intelligence artificielle et de la spectroscopie VIS-NIR pour la détection non destructive de l'adultération du miel.
 
 📋 Table des Matières
 Aperçu
@@ -130,7 +130,10 @@ Amal Lastak
 
 Étudiante en 2ème année cycle d'ingénieur - École Nationale d'Intelligence Artificielle et Digitale
 
-Stage MAScIR (Moroccan Foundation for Advanced Science, Innovation and Research)
+**Stage MAScIR** - Moroccan Foundation for Advanced Science, Innovation and Research  
+**Centre** : Digitalisation & dispositifs micro-électroniques intelligents  
+**Période** : 28/07/2025 au 28/09/2025  
+**Encadrant** : M. Reda Rabie  
 
 Période : 28/07/2025 au 28/09/2025
 
